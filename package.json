@@ -1,0 +1,38 @@
+{
+  "name": "@sarmkadan/gpt-fetch",
+  "version": "1.0.0",
+  "description": "Minimal OpenAI GPT client using native fetch - chat, embeddings, functions, streaming",
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "homepage": "https://sarmkadan.com",
+  "license": "MIT",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "openai",
+    "gpt",
+    "chatgpt",
+    "api",
+    "fetch",
+    "ai",
+    "llm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/gpt-fetch"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/gpt-fetch/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node test/basic.js"
+  },
+  "devDependencies": {}
+}

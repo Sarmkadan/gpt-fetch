@@ -1,0 +1,7 @@
+test/
+.github/
+*.test.js
+*.spec.js
+.eslintrc*
+.prettierrc*
+tsconfig.json
